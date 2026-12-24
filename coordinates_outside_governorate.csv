@@ -1,0 +1,363 @@
+place_id,english_name,governorate,latitude,longitude
+EG_00025,Al Jami`ah,Alexandria,30.96454,29.53807
+EG_00063,Burj al 'Arab,Alexandria,30.90316,29.55276
+EG_00064,Burj al 'Arab al Jadidah,Alexandria,30.88525,29.57721
+EG_00076,`Ilwat `Abd an Nabi,Alexandria,31.08035,29.93392
+EG_00077,`Ilwat al Hajj Hamad,Alexandria,31.07926,29.92322
+EG_00078,`Ilwat al Hajj `Umar,Alexandria,31.07829,29.9132
+EG_00079,`Ilwat ash Shaykh Sa`id,Alexandria,31.088,29.93624
+EG_00085,`Izbat Abu Bakr,Alexandria,30.95585,29.90273
+EG_00088,`Izbat al `Aqqadi,Alexandria,30.90999,29.53648
+EG_00091,`Izbat al Baydah,Alexandria,31.03699,29.9124
+EG_00178,Naj` `Azzam,Alexandria,30.96432,29.55347
+EG_00200,Qaryah Siyahiyah,Alexandria,30.97334,29.5554
+EG_00217,Qaryat Shuruq,Alexandria,30.98109,29.58611
+EG_00240,As Siba'iyah,Aswan,25.19413,32.6771
+EG_00363,`Izbat Bilal,Asyut,26.7898,31.53481
+EG_00367,`Izbat `Ujayl,Asyut,26.87687,31.50686
+EG_00502,Al Mu`addiyah,Beheira,31.26827,30.17207
+EG_00544,Ar Rawdah al Jadidah,Beheira,31.14634,29.98843
+EG_00573,At Tadamun,Beheira,30.63683,29.93658
+EG_00623,`Izab ath Thalathin,Beheira,31.21411,30.02673
+EG_01324,`Izbat Hasanayn,Beheira,31.16173,29.99015
+EG_01547,`Izbat Qasim,Beheira,31.26924,30.18713
+EG_01797,Khurshid,Beheira,31.20006,30.03549
+EG_01881,Qaryah Khamsah/Arba`ah,Beheira,31.1529,29.99365
+EG_01990,Al Hajayizah,Beni Suef,31.06158,32.21501
+EG_01997,Al Qaryah Raqam Arba`ah,Beni Suef,28.76772,30.70982
+EG_02022,`Izbah Raqam Arba`ah al Qibliyah,Beni Suef,28.7646,30.70332
+EG_02024,`Izbat al `Aqayidah,Beni Suef,31.10102,32.0149
+EG_02025,`Izbat al Bahariwah,Beni Suef,31.07638,32.02972
+EG_02028,`Izbat al Hawayisah,Beni Suef,31.07435,32.07354
+EG_02029,`Izbat al Qawayitah,Beni Suef,31.04738,32.21623
+EG_02034,`Izbat ash Shilb,Beni Suef,31.03374,32.04521
+EG_02044,`Izbat Sa`dawi,Beni Suef,28.763,30.75115
+EG_02047,`Izbat Tis`in,Beni Suef,31.04838,32.03997
+EG_02268,Qaryah Raqm Sab`ah,Cairo,30.45557,31.7815
+EG_02269,Qaryah Raqm Wahid,Cairo,30.469,31.77175
+EG_02591,`Izbat al Burj,Dakahlia,31.5084,31.84106
+EG_02640,`Izbat al Jard,Dakahlia,31.20161,31.26807
+EG_02714,`Izbat an Najjar,Dakahlia,31.24798,31.75596
+EG_02995,`Izbat Rufa'il,Dakahlia,31.21408,31.66789
+EG_03092,Kafr al Abhar,Dakahlia,31.13244,31.23388
+EG_03309,Shatt `Ezbet el-Lahm,Dakahlia,31.43637,31.80354
+EG_03384,`Izbat `Abd al Mu`ti Sinnu,Damietta,31.43088,31.55485
+EG_03390,`Izbat Abu Sa`adah al Kubra,Damietta,31.32903,31.54952
+EG_03391,`Izbat Abu Sa`adah as Sughra,Damietta,31.34391,31.54449
+EG_03417,`Izbat an Najajirah,Damietta,31.31237,31.58231
+EG_03422,`Izbat as Salsul,Damietta,31.36774,31.47627
+EG_03426,`Izbat at Tukhi,Damietta,31.30401,31.5903
+EG_03427,`Izbat at Tulumbat,Damietta,31.38033,31.49159
+EG_03441,`Izbat Muhammad Abu Sa`id,Damietta,31.3071,31.58773
+EG_03443,`Izbat Muhammad Husayn,Damietta,31.29713,31.6108
+EG_03445,`Izbat Muhammad Salim,Damietta,31.30944,31.58577
+EG_03448,`Izbat Rashid,Damietta,31.37269,31.48737
+EG_03460,`Izbat Yusri,Damietta,31.3575,31.48901
+EG_03464,Jamasah,Damietta,31.43539,31.55485
+EG_03714,Abu an Najah,Gharbia,31.13984,31.16996
+EG_03731,Al `Izbah al Bahariyah,Gharbia,31.03143,30.99321
+EG_03748,Amyut,Gharbia,31.02514,30.94498
+EG_03760,Ash Shin,Gharbia,31.00821,30.88816
+EG_03802,`Izbat `Abd al Fattah ad Dardiri,Gharbia,31.01514,30.8589
+EG_03806,`Izbat `Abd al Majid ash Shadhli,Gharbia,31.00208,30.8533
+EG_03816,`Izbat Abu `Ali,Gharbia,31.03185,30.96264
+EG_03818,`Izbat Abu as Sayyid,Gharbia,31.1563,31.2189
+EG_03819,`Izbat Abu Badr,Gharbia,31.14549,31.21555
+EG_03820,`Izbat Abu Basyuni,Gharbia,31.14765,31.20609
+EG_03826,`Izbat Abu Shadi,Gharbia,31.14964,31.17281
+EG_03827,`Izbat Abu Sharif,Gharbia,31.15631,31.21247
+EG_03835,`Izbat ad Duktur Husayn,Gharbia,31.03741,30.944
+EG_03846,`Izbat al `Alayili,Gharbia,31.15325,31.17723
+EG_03849,`Izbat al `Awayidah,Gharbia,31.03481,30.95651
+EG_03859,`Izbat al Buhut,Gharbia,31.13888,31.16561
+EG_03863,`Izbat al Harmil,Gharbia,31.02961,30.9509
+EG_03893,`Izbat al Jamal,Gharbia,31.15194,31.19241
+EG_03921,`Izbat `Amashah,Gharbia,31.04568,31.26096
+EG_03923,`Izbat an Namakiyah,Gharbia,31.03178,30.92118
+EG_03928,`Izbat ar Rawdah,Gharbia,31.13652,31.12705
+EG_03947,`Izbat ath Thamanma'ah,Gharbia,31.1325,31.08678
+EG_03955,`Izbat Bahjat al Kubra,Gharbia,31.02503,30.91402
+EG_04017,`Izbat Mustafa ash Shuri,Gharbia,31.01844,30.78672
+EG_04018,`Izbat Mustafa Darwish,Gharbia,31.13485,31.08001
+EG_04022,`Izbat Raghib,Gharbia,31.14216,31.10807
+EG_04034,`Izbat Samir Khalil,Gharbia,31.00056,30.86897
+EG_04055,`Izbat `Uthman Shawqi,Gharbia,31.01131,30.86885
+EG_04056,`Izbat Warathah Barakat,Gharbia,31.14025,31.10641
+EG_04064,Janakilis,Gharbia,31.12968,31.12702
+EG_04067,Kafr ad Dawwar,Gharbia,31.00172,30.75797
+EG_04101,Kafr Dukhmays,Gharbia,31.13385,31.0566
+EG_04105,Kafr Hamzah,Gharbia,30.23144,31.33145
+EG_04125,Kafr Salim,Gharbia,31.02364,30.77993
+EG_04153,Mansha'at Ramalu,Gharbia,30.51989,31.161
+EG_04238,Sisah,Gharbia,31.14085,31.07321
+EG_04265,Al Khurman,Giza,29.33111,31.21972
+EG_04410,`Izbat al Mallahah,Ismailia,30.96296,32.17709
+EG_04803,`Izbat al Amlak,Kafr El Sheikh,31.35096,31.46928
+EG_05087,`Izbat ash Shaykh Khalaf,Kafr El Sheikh,31.15688,31.292
+EG_05090,`Izbat ash Shinnawi,Kafr El Sheikh,31.16861,31.2929
+EG_05264,`Izbat Mu`adh `Afifi,Kafr El Sheikh,31.45027,30.68191
+EG_05579,Ad Dab`iyah,Luxor,25.64601,32.59334
+EG_05581,Al `Ashshi,Luxor,25.7741,32.73249
+EG_05582,Al Baghdadi,Luxor,25.63567,32.60708
+EG_05583,Al Ba`irat,Luxor,25.71046,32.60661
+EG_05584,Al Bayadiyah,Luxor,25.66477,32.63539
+EG_05585,Al Hubayl,Luxor,25.67669,32.67211
+EG_05586,Al `Idisat,Luxor,25.58172,32.49553
+EG_05588,Al Madamud,Luxor,25.73433,32.712
+EG_05589,Al Qibli Qamula,Luxor,25.79614,32.72523
+EG_05590,As Sa`ayidah,Luxor,25.76549,32.70952
+EG_05591,Ash Shaghab,Luxor,25.58683,32.53397
+EG_05592,Az Zayniyah Bahri,Luxor,25.76498,32.68532
+EG_05593,Az Zayniyah Qibli,Luxor,25.75089,32.6776
+EG_05594,`Izbat Abu Habashi,Luxor,25.76603,32.66544
+EG_05595,Jazirat al `Awwamiyah,Luxor,25.66587,32.62106
+EG_05597,Munsha'at al `Ammari,Luxor,25.68598,32.69594
+EG_05598,Naj` Abu Tarbush,Luxor,25.72155,32.72279
+EG_05599,Naj` ad Dukat,Luxor,25.64383,32.64324
+EG_05600,Naj` al `Arab,Luxor,25.68798,32.71106
+EG_05601,Naj` al Fatatih,Luxor,25.57069,32.52504
+EG_05602,Naj` al Husaynat,Luxor,25.59585,32.55624
+EG_05603,Naj` al Khudrat,Luxor,25.6488,32.66228
+EG_05604,Naj` al Muhdat,Luxor,25.57033,32.48737
+EG_05605,Naj` Asmant al Kabirah,Luxor,25.80301,32.70708
+EG_05606,Naj` at Tawil,Luxor,25.59364,32.50393
+EG_05607,Naj` az Zanaqitah,Luxor,25.67325,32.68873
+EG_05608,Naj` az Zanati,Luxor,25.69083,32.56779
+EG_05609,Naj` Hilami,Luxor,25.74937,32.67658
+EG_05610,Naj` Jad al Karim,Luxor,25.73539,32.73824
+EG_05611,Naj` Raml al Aqalitah,Luxor,25.69843,32.59489
+EG_05612,Tud,Luxor,25.58278,32.5329
+EG_05617,Al Marwah,Matrouh,30.67043,29.91736
+EG_05623,`Izbah Raqam ath Thaminat `Ashar,Matrouh,30.81209,29.65093
+EG_05624,`Izbat al `Ula,Matrouh,30.82349,29.62342
+EG_05643,Mahmud Shaltut,Matrouh,30.77658,29.95294
+EG_05645,Masakin al Qaryah al Markaziyah,Matrouh,30.77366,29.65931
+EG_05647,Qaryah Raqam al `Ashrun,Matrouh,30.77987,29.62252
+EG_05649,Qaryah Raqam as Sabi`at `Ashar,Matrouh,30.79626,29.67928
+EG_05650,Qaryah Raqam at Tasi`at `Ashar,Matrouh,30.79008,29.64825
+EG_05657,Qaryat Abu Zahrah,Matrouh,30.77032,29.69488
+EG_05707,Al Fanit,Minya,28.73858,30.91085
+EG_05737,An Nasiriyah,Minya,27.60166,30.80241
+EG_05765,Bani Haram,Minya,27.61125,30.78538
+EG_06039,Abu Mashhur,Monufia,30.69766,31.0476
+EG_06058,Al Halamishah,Monufia,30.66473,31.11843
+EG_06070,Al Khatatibah al Balad,Monufia,30.37538,30.83957
+EG_06152,`Izbat Abu Bakr,Monufia,30.41814,30.82787
+EG_06154,`Izbat Abu Dawud,Monufia,30.45218,30.83761
+EG_06163,`Izbat ad Diyabah,Monufia,30.71832,30.83141
+EG_06175,`Izbat al `Abadilah,Monufia,30.70186,30.81016
+EG_06184,`Izbat al `Awayishah,Monufia,30.7185,30.81617
+EG_06195,`Izbat al Hutaym,Monufia,30.71461,30.80407
+EG_06213,`Izbat al Jayyar,Monufia,30.38748,30.84539
+EG_06221,`Izbat al Khashayimah,Monufia,30.71452,30.81179
+EG_06227,`Izbat al Maghrabi,Monufia,30.71208,30.81543
+EG_06231,`Izbat al Minshawi,Monufia,30.39186,30.83014
+EG_06236,`Izbat al Qiti`ah,Monufia,30.71633,30.82355
+EG_06238,`Izbat al Wakil,Monufia,30.43429,30.82426
+EG_06259,`Izbat as Sata Mina Limanshawi,Monufia,30.67803,31.08309
+EG_06271,`Izbat ash Sharashirah,Monufia,30.71992,30.97509
+EG_06290,`Izbat Basyuni `Atwan,Monufia,30.73417,30.89224
+EG_06294,`Izbat Duktur Sabri,Monufia,30.70702,30.82057
+EG_06329,`Izbat Mahmud `Abd ar Rahman,Monufia,30.70881,30.83323
+EG_06348,`Izbat Muhammad Mansur,Monufia,30.61066,31.21034
+EG_06357,`Izbat Mustafa Rih,Monufia,30.6107,31.21131
+EG_06362,`Izbat Ra`dan ar Ranqali,Monufia,30.61717,31.21196
+EG_06375,`Izbat Saqr,Monufia,30.44796,30.82053
+EG_06417,Kafr al `Arab,Monufia,30.7298,30.92336
+EG_06425,Kafr al Hammadiyah,Monufia,30.66817,31.1012
+EG_06443,Kafr ash Shaykh Sab` ar Rijal,Monufia,30.65432,31.16064
+EG_06445,Kafr ash Shaykh Shihatah,Monufia,30.72871,30.91924
+EG_06447,Kafr ash Shurafa al Gharbi,Monufia,30.72379,30.85366
+EG_06560,Qashtukh,Monufia,30.74151,30.93668
+EG_06634,Al Gharirah,New Valley,25.49925,32.47522
+EG_06636,Al Kawamil Bahri,New Valley,26.46852,31.68299
+EG_06637,Al Kawamil Qibli,New Valley,26.4451,31.69514
+EG_06641,Al Qaryah bid Duwayr,New Valley,26.8455,31.34724
+EG_06642,Al Qurnah,New Valley,25.73261,32.61042
+EG_06647,At Tarif,New Valley,25.73826,32.63684
+EG_06648,At Tuwayrat,New Valley,26.1086,32.73473
+EG_06649,Bani `Udayy al Bahriyah,New Valley,27.25142,30.92549
+EG_06654,Durunkah,New Valley,27.1395,31.17669
+EG_06687,Naj` Abu Badr,New Valley,25.21565,32.59135
+EG_06688,Naj` al `Arab,New Valley,26.10237,32.508
+EG_06689,Naj` al Ghabat,New Valley,26.16873,31.94692
+EG_06694,Naj` Khadir Hamad,New Valley,27.48666,30.72312
+EG_06696,Naj` Sallam,New Valley,26.04401,32.10858
+EG_06773,Rafah,North Sinai,31.28204,34.23869
+EG_06775,Ad Dibah,Port Said,31.3573,32.06833
+EG_06776,Al Husayniyah,Port Said,31.14034,32.15411
+EG_06777,Al Jarab`ah,Port Said,31.31647,32.13685
+EG_06779,'Arab ad Dib,Port Said,31.04849,32.13298
+EG_06780,At Tall al Ahmar,Port Said,31.1366,32.18416
+EG_06781,Az-Zuhur,Port Said,31.26504,32.26405
+EG_06787,`Izbat ad Daqaniwah,Port Said,31.08319,32.07312
+EG_06789,`Izbat an Nakhlah,Port Said,31.09463,32.14476
+EG_06790,`Izbat ash Shalatiyat,Port Said,31.03806,32.10333
+EG_06791,`Izbat ash Shuhutah,Port Said,31.06464,32.10648
+EG_06792,`Izbat Hamdan 'Ali,Port Said,31.06919,32.14737
+EG_06793,`Izbat Muhammad Abu Ibrahim,Port Said,31.08906,32.097
+EG_06794,`Izbat Muhammad `Ali Hamdan,Port Said,31.06095,32.12731
+EG_06795,`Izbat Sulayman Abu `Ali,Port Said,31.08092,32.12104
+EG_06797,Masakin at Taqah ash Shamsiyah,Port Said,31.26335,32.26703
+EG_06798,Masakin Khalid Bin al Walid,Port Said,31.26441,32.26091
+EG_06801,Masakin Mukhaffadat at Takalif,Port Said,31.26186,32.26835
+EG_06804,Masakin `Umar Bin al Khattab,Port Said,31.26442,32.26652
+EG_06807,Qaryat al Firdaws,Port Said,31.29821,32.17952
+EG_06808,Qaryat al Jamil,Port Said,31.29086,32.19819
+EG_06809,Qaryat al Minasrah,Port Said,31.33289,32.10822
+EG_06810,Sakan al Hajj Sa`d,Port Said,31.05571,32.09849
+EG_06856,Basus,Qalyubia,30.13436,31.21518
+EG_06876,`Izbat Abu Basha,Qalyubia,30.47217,31.14381
+EG_06887,`Izbat al Hammadi,Qalyubia,30.5906,31.33678
+EG_06890,`Izbat al Mufti,Qalyubia,30.59857,31.33218
+EG_06894,`Izbat `Ali `Atiyah,Qalyubia,30.5056,31.1814
+EG_06906,`Izbat Ibrahim Hassan,Qalyubia,30.52021,31.19027
+EG_06955,Kafr ash Shaykh Marwan,Qalyubia,30.59079,31.33006
+EG_06959,Kafr at Turjuman,Qalyubia,30.02731,31.09557
+EG_06962,Kafr Fanus,Qalyubia,30.58858,31.32375
+EG_06964,Kafr Hamdi,Qalyubia,30.59473,31.33083
+EG_07017,Quwaysina al Mahattah,Qalyubia,30.54695,31.13441
+EG_07260,Naqnaq,Qena,26.21038,32.08445
+EG_07274,Tumas wa `Afiyah,Qena,25.37951,32.47819
+EG_07279,Abu Manna` Qibli,Red Sea,26.16509,32.44636
+EG_07280,Ad Dirr wa Tunqalah,Red Sea,24.53045,33.03735
+EG_07281,Al `Asiyat,Red Sea,28.46673,30.86608
+EG_07282,Al `Awamir,Red Sea,27.29722,31.19181
+EG_07283,Al Ghurayyib,Red Sea,27.13589,31.32041
+EG_07284,Al Hammamiyah,Red Sea,26.93071,31.48813
+EG_07285,Al Haradnah,Red Sea,26.7169,31.65596
+EG_07286,Al Hibah,Red Sea,28.77456,30.92358
+EG_07287,Al `Itmaniyah,Red Sea,26.89588,31.51653
+EG_07288,Al Jallawiyah,Red Sea,26.74546,31.62124
+EG_07290,Al Khawalid,Red Sea,27.08622,31.38512
+EG_07291,Al Killabat ash Sharqiyah,Red Sea,27.19157,31.26068
+EG_07293,Al Ma`abidah,Red Sea,27.3378,31.02173
+EG_07295,An Nawawirah,Red Sea,26.85636,31.52421
+EG_07296,An Nazlah al Mustajiddah,Red Sea,27.07491,31.39131
+EG_07297,Ar Rayayinah bil Hajir,Red Sea,26.73074,31.63736
+EG_07298,Ar Ruwayjat,Red Sea,27.05216,31.41938
+EG_07299,`Arab al `Atiyat,Red Sea,26.30697,32.05726
+EG_07300,`Arab al `Atiyat al Bahriyah,Red Sea,27.32797,31.06691
+EG_07301,`Arab al Qadadih,Red Sea,27.31334,31.14087
+EG_07302,`Arab Mutayr,Red Sea,27.26551,31.23672
+EG_07303,As Salam,Red Sea,28.43104,30.84646
+EG_07304,As Salihiyah,Red Sea,26.14936,32.76084
+EG_07305,As Sawalim al Bahriyah,Red Sea,27.31365,31.07353
+EG_07306,Ash Sharawinah al Bahriyah,Red Sea,25.2325,32.65619
+EG_07307,Ash Sharawinah al Qibliyah,Red Sea,25.22294,32.67548
+EG_07308,Ash Shaykh an Najjar Abu `Ali,Red Sea,25.14462,32.77267
+EG_07309,Bani Khalid,Red Sea,28.29287,30.759
+EG_07310,Dayr Jabal at Tayr,Red Sea,28.28164,30.75182
+EG_07313,`Izbat al Aqbat,Red Sea,26.90832,31.51398
+EG_07314,`Izbat ar Rukkah,Red Sea,26.85029,31.5264
+EG_07315,`Izbat ash Shaykh Hasan,Red Sea,28.4122,30.83249
+EG_07316,`Izbat ash Shaykh `Isa,Red Sea,26.96868,31.45784
+EG_07317,`Izbat ash Shaykh Suwayf,Red Sea,27.22087,31.2597
+EG_07318,`Izbat az Zahari,Red Sea,26.82647,31.52397
+EG_07319,`Izbat Bani Khalil,Red Sea,28.9385,31.02601
+EG_07320,`Izbat Ghayyadah ash Sharqiyah,Red Sea,28.92984,31.01778
+EG_07321,`Izbat Jibali,Red Sea,27.33243,31.09966
+EG_07322,`Izbat Mahmud Faraj,Red Sea,26.8361,31.52069
+EG_07323,Jabal at Tayr,Red Sea,28.23108,30.76087
+EG_07324,Kurusku,Red Sea,24.54376,33.04863
+EG_07325,Madinat Niyab,Red Sea,25.1192,32.81435
+EG_07331,Naj` Abu al Hasan,Red Sea,26.00282,32.85009
+EG_07332,Naj` ad Dahiri,Red Sea,25.55803,32.50423
+EG_07333,Naj` ad Dayr,Red Sea,26.36426,31.90262
+EG_07334,Naj` ad Dumariyah,Red Sea,25.05043,32.88219
+EG_07335,Naj` al `Ababidah,Red Sea,25.27506,32.59576
+EG_07336,Naj` al `Abbudi,Red Sea,26.12177,32.78579
+EG_07337,Naj` al `Amayrah,Red Sea,26.23923,32.13165
+EG_07338,Naj` al Fakhurah,Red Sea,25.27961,32.59056
+EG_07339,Naj` al Hamidat,Red Sea,25.40087,32.57609
+EG_07340,Naj` al Jazirah,Red Sea,26.89302,31.506
+EG_07341,Naj` al Kallahin,Red Sea,26.27182,32.08676
+EG_07342,Naj` al Mafalisah,Red Sea,25.08852,32.84684
+EG_07343,Naj` al Mudill al Qibli,Red Sea,28.8564,30.93481
+EG_07344,Naj` an Nasr,Red Sea,26.75461,31.58146
+EG_07345,Naj` `Arab as Sabhah,Red Sea,26.25841,32.11012
+EG_07346,Naj` `Arab Mitayr,Red Sea,27.02257,31.43252
+EG_07347,Naj` as Suways,Red Sea,26.01349,32.84754
+EG_07348,Naj` ash Shaykh `Abd ar Rahman,Red Sea,26.0243,32.8452
+EG_07349,Naj` Bi'r `Anbar,Red Sea,26.04943,32.84195
+EG_07350,Naj` Hilal,Red Sea,25.1225,32.8125
+EG_07351,Naj` Kawm Bisaw,Red Sea,27.31951,31.10528
+EG_07352,Naj` Mubarak,Red Sea,26.75675,31.59182
+EG_07353,Naj` Muhammad `Abbasah,Red Sea,26.75078,31.61665
+EG_07354,Naj` Ruwayshid,Red Sea,27.2395,31.25671
+EG_07355,Naj` Salah Nasr,Red Sea,25.06767,32.87592
+EG_07356,Nasir,Red Sea,24.54246,33.03449
+EG_07357,Nazlat al Harajat,Red Sea,27.31405,31.05157
+EG_07358,Nazlat Hamam Ahmad,Red Sea,27.32103,31.10784
+EG_07360,Qaryat al Junaynah wa ash Shubbak,Red Sea,24.51651,33.04288
+EG_07363,Qaryat Wadi `Abbadi Numrah Ithnayn,Red Sea,25.00922,32.97729
+EG_07364,Qaryat Wadi `Abbadi Numrah Wahid,Red Sea,25.00159,32.9341
+EG_07365,Qattah,Red Sea,24.52522,33.03719
+EG_07366,Qurnat Thalith,Red Sea,24.59465,33.02252
+EG_07371,Shaturmah,Red Sea,24.5417,33.0583
+EG_07378,Abu Hilayfah,Sharqia,30.529,31.82026
+EG_07445,Al Jazirah al Khadra',Sharqia,30.53434,31.83059
+EG_07480,Al Qassasin al Jadidah,Sharqia,30.55734,31.99191
+EG_07484,Al Qubbah,Sharqia,30.57646,31.33469
+EG_07504,`Arab al Mahasinah,Sharqia,31.07327,32.21702
+EG_07535,At Tall al Kabir,Sharqia,30.54323,31.78504
+EG_07536,At Tall as Saghir,Sharqia,30.53833,31.80545
+EG_07638,`Izbat `Abd ar Rahman Abu `Afiyah,Sharqia,30.80963,31.43201
+EG_07639,`Izbat `Abd ar Rahman Ghanim,Sharqia,30.53774,32.00759
+EG_07650,`Izbat Abu `Adrub,Sharqia,30.53872,31.78044
+EG_07696,`Izbat Abu Jafifah,Sharqia,30.55029,31.97715
+EG_07702,`Izbat Abu Kurum,Sharqia,30.53952,31.99652
+EG_07708,`Izbat Abu Ma`ruf,Sharqia,30.53011,31.92529
+EG_07709,`Izbat Abu Muharib,Sharqia,30.55072,31.99054
+EG_07770,`Izbat ad Dawawin,Sharqia,30.53905,31.95751
+EG_07867,`Izbat al Balat,Sharqia,31.00577,32.22134
+EG_07881,`Izbat al Baz,Sharqia,30.81095,31.56036
+EG_07900,`Izbat al Fath,Sharqia,30.97909,32.22403
+EG_07922,`Izbat al Hajj Muhammad Hasan,Sharqia,30.53572,32.00362
+EG_07946,`Izbat al Haswah,Sharqia,30.54319,31.9362
+EG_07978,`Izbat al Ja``ar,Sharqia,30.54082,31.91616
+EG_07982,`Izbat al Jamalitah,Sharqia,31.06773,32.17126
+EG_07987,`Izbat al Jawhari al Banna al Kabirah,Sharqia,30.8105,31.43939
+EG_07995,`Izbat al Jimmayzah,Sharqia,30.54015,31.94625
+EG_08031,`Izbat al Ku`,Sharqia,30.5237,31.92711
+EG_08079,`Izbat al Mujahidin al `Arab,Sharqia,30.50493,31.853
+EG_08096,`Izbat al Qasimi,Sharqia,30.82205,31.45577
+EG_08101,`Izbat al `Uhdah,Sharqia,30.52891,31.87078
+EG_08127,`Izbat `Ali Mas`ud,Sharqia,30.61105,31.35053
+EG_08144,`Izbat an Na`irat,Sharqia,30.5382,31.92865
+EG_08235,`Izbat ash Shalabiwah,Sharqia,30.97963,31.70112
+EG_08253,`Izbat ash Shaykh Gharib,Sharqia,30.54193,31.95895
+EG_08339,`Izbat Butrus Sa`d,Sharqia,30.87264,31.57107
+EG_08345,`Izbat Dush,Sharqia,30.89845,31.61638
+EG_08351,`Izbat Faraj Allah Sharif,Sharqia,30.53427,31.95128
+EG_08394,`Izbat Hasan al Ibrashi,Sharqia,30.81148,31.52651
+EG_08411,`Izbat Husayn al Amir,Sharqia,30.54665,31.95386
+EG_08426,`Izbat Ibrahim Muhammad,Sharqia,30.54761,31.96818
+EG_08454,`Izbat Isma`il an Nazir,Sharqia,30.80982,31.48369
+EG_08537,`Izbat Muhammad `Ali Sayyid,Sharqia,30.54147,32.00422
+EG_08543,`Izbat Muhammad at Tawil,Sharqia,30.53734,31.97772
+EG_08546,`Izbat Muhammad Dawud,Sharqia,30.5295,31.85072
+EG_08548,`Izbat Muhammad Husayn ash Shahhat,Sharqia,30.53335,31.9423
+EG_08551,`Izbat Muhammad Ibrahim Sa`id,Sharqia,30.80367,31.38446
+EG_08553,`Izbat Muhammad `Isa,Sharqia,30.53158,31.93586
+EG_08556,`Izbat Muhammad Musilhi,Sharqia,30.53497,31.97914
+EG_08582,`Izbat Mustafa Dawud,Sharqia,30.54662,31.94749
+EG_08598,`Izbat Nayif,Sharqia,30.90418,31.63083
+EG_08618,`Izbat Raghib,Sharqia,30.83396,31.59194
+EG_08731,`Izbat Umm `Azzam,Sharqia,30.54468,31.99621
+EG_08734,`Izbat Umm Mashaq,Sharqia,30.52527,31.90579
+EG_08753,`Izbat Yunus,Sharqia,30.80851,31.48938
+EG_08757,`Izbat Yusuf Salamah,Sharqia,30.80048,31.37104
+EG_08873,Kafr as Sa`ayidah,Sharqia,30.55508,31.30148
+EG_08892,Kafr at Tamimi,Sharqia,30.61061,31.3609
+EG_08916,Kafr Hijji,Sharqia,31.0292,31.74493
+EG_08930,Kafr Muhammad Ahmad,Sharqia,30.55664,31.312
+EG_08960,Madinat at Tala'i`,Sharqia,30.19378,31.63824
+EG_09025,Qaryah Raqm Thalathah,Sharqia,30.48813,31.82661
+EG_09063,Shibah,Sharqia,30.56504,31.31035
+EG_09115,Al Balabish,Sohag,26.21232,32.13564
+EG_09157,Al Qusah,Sohag,26.1707,32.15608
+EG_09212,Bayt Khallaf,Sohag,26.3059,31.78942
+EG_09250,Naj` ash Shaykh Mubadir,Sohag,26.19056,32.1435
+EG_09304,`Izbat al Kibrit,Suez,30.23276,32.47499
+EG_09306,Kibrit,Suez,30.22518,32.46951

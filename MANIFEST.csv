@@ -1,0 +1,6 @@
+file,source_url,retrieved_at_utc,sha256,rows,notes
+data/raw/geonames/EG.zip,https://download.geonames.org/export/dump/EG.zip,2026-12-22T08:29:26Z,a3e318aa1a7b7c4d92e4c35131e2f82110f5bcf27c45fe9d6e529f52a1fb2148,0,Original compressed GeoNames Egypt dump snapshot
+data/raw/geonames/EG.txt,https://download.geonames.org/export/dump/EG.zip,2026-12-22T08:29:26Z,7f9074c708ef1bfc0127755052d5722bf623c464c667666e093a5387e3eb708a,35031,Extracted headerless UTF-8 tab-separated GeoNames Egypt table (19 columns)
+data/raw/geonames/admin1CodesASCII.txt,https://download.geonames.org/export/dump/admin1CodesASCII.txt,2026-12-22T08:29:26Z,f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813,3803,GeoNames administrative level 1 (governorate) code lookup table
+data/raw/wikipedia/list_of_cities_and_towns_in_egypt.html,https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Egypt,2026-12-22T08:29:26Z,7cef092e02afbbdb7fa35260e4e9d3f24ed348a30e65daf750e7acaffdf4cda3,33,Cached HTML snapshot of Wikipedia List of cities and towns in Egypt (robots.txt verified)
+data/raw/nominatim/nominatim_cache.jsonl,https://nominatim.openstreetmap.org/search,2026-12-22T08:32:57Z,bbcd52a7dfd76396bda0a0edac8051a417e891a5833926ff38d01656834c9cac,33,JSONL cache of OSM Nominatim search responses (<= 1 req/sec rate limit)
